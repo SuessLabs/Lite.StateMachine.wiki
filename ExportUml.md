@@ -35,7 +35,7 @@ var dot = machine.ExportUml(includeLegend: true, graphName: "Basic State Machine
 System.IO.File.WriteAllText("machine.dot", dot);
 ```
 
-### Setting a Top-Level Initial State
+### Set Initial State
 
 Option to set a single or multiple `initialStateId`.
 
@@ -71,7 +71,9 @@ string dot = machine.ExportUml(
   parentToChildColor: "green3");
 ```
 
-## Rendering DOT → SVG or PNG with Graphviz
+## Export as SVG/PNG
+
+Rendering DOT → SVG or PNG with Graphviz
 
 ```cs
 using System.Diagnostics;
