@@ -1,7 +1,8 @@
 The Lite.StateMachine offers the ability to export UML of your state machine into the Graphviz (DOT graph) format. This is useful for documentation, discovering bugs early on, your blog posts, and more.  The `ExportUml(..)` method features options to customize your graphs the way you see fit.
 
 <!-- Original 1080 x 633 -->
-<img width="720" height="422" alt="SampleGraphviz-1080" src="https://github.com/user-attachments/assets/037b344e-f847-4c36-859d-590e77c6a41d" />
+<!-- <img width="720" height="422" alt="SampleGraphviz-1080" src="https://github.com/user-attachments/assets/037b344e-f847-4c36-859d-590e77c6a41d" /> -->
+<img alt="Sample Graphviz" src="https://github.com/user-attachments/assets/037b344e-f847-4c36-859d-590e77c6a41d" />
 
 ## Parameter Options
 
