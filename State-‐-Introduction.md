@@ -9,8 +9,8 @@ Let's start with a basic state machine
 | Name | Type | Description |
 |-|-|-|
 | State     | `IState` | Basic state that can perform an operation or just move along. |
-* Composite | `IState` | A "parent" state which contains sub-states. The states can be any of these 3 types of states. |
-* Command   | `ICommand` | A state which sends a message and expects a response. The response arrives in the `OnMessage` method. If it is not received in time (_default 3 seconds_), it will trigger the `OnTimeout` method. |
+| Composite | `IState` | A "parent" state which contains sub-states. The states can be any of these 3 types of states. |
+| Command   | `ICommand` | A state which sends a message and expects a response. The response arrives in the `OnMessage` method. If it is not received in time (_default 3 seconds_), it will trigger the `OnTimeout` method. |
 
 ### State `Result`
 
