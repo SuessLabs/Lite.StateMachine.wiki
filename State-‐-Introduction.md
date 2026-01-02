@@ -72,7 +72,9 @@ Need help picking a container, check out these statistics (_[source](https://git
 
 ## Context
 
-The [Context](#) is used for passing data from one state to the next.
+The [Context](#) is used for passing data from one state to the next.  The Context has 2 core properties `Parameters` and `ErrorStack` which the user can populate and carry along to the other states for passing data.
+
+The `StateMachine` has a property named, `IsContextPersisted`, which determines the lifetime of the parameters (default = `true`). Meaning, whether or not the keys will be garbage collected by `StateMachine` after transiting through the hierarchy of _Composite states_. When disabled (`false`), keys added to `Parameters` and `ErrorStack` during Composite state's OnEntering will remain for the lifetime of that level's hierarchy.
 
 Read more about how the [Context](#) works in its own section.
 
