@@ -26,16 +26,16 @@ Legends:
 Date: 2026-01-04
 
 ```
-| Method                   | CyclesBeforeExit | Mean     | Error    | StdDev   | Median   | Gen0   | Allocated |
-|------------------------- |----------------- |---------:|---------:|---------:|---------:|-------:|----------:|
-| BasicStatesRunsAsync     | 1                | 705.4 ns | 14.01 ns | 31.35 ns | 688.2 ns | 0.1965 |   3.62 KB |
-| BasicStatesRunsSync      | 1                | 745.1 ns | 28.91 ns | 84.77 ns | 703.4 ns | 0.1965 |   3.62 KB |
-| BasicStatesRunsAsync     | 100              | 709.6 ns | 10.32 ns |  9.65 ns | 705.2 ns | 0.1965 |   3.62 KB |
-| BasicStatesRunsSync      | 100              | 686.1 ns | 13.56 ns | 16.66 ns | 682.8 ns | 0.1965 |   3.62 KB |
-| BasicStatesRunsAsync     | 1000             | 688.5 ns |  6.22 ns |  5.20 ns | 690.7 ns | 0.1965 |   3.62 KB |
-| BasicStatesRunsSync      | 1000             | 667.7 ns |  6.12 ns |  5.73 ns | 668.3 ns | 0.1965 |   3.62 KB |
-| BasicStatesRunsAsync     | 10000            | 694.7 ns |  3.33 ns |  2.78 ns | 694.3 ns | 0.1965 |   3.62 KB |
-| BasicStatesRunsSync      | 10000            | 701.7 ns | 14.05 ns | 26.04 ns | 699.2 ns | 0.1965 |   3.62 KB |
+| Method               | CyclesBeforeExit | Mean     | Error    | StdDev   | Gen0   | Allocated |
+|----------------------|----------------- |---------:|---------:|---------:|-------:|----------:|
+| BasicStatesRunsAsync | 1                | 705.4 ns | 14.01 ns | 31.35 ns | 0.1965 |   3.62 KB |
+| BasicStatesRunsSync  | 1                | 702.7 ns |  9.56 ns |  8.47 ns | 0.1965 |   3.62 KB |
+| BasicStatesRunsAsync | 100              | 699.1 ns | 11.94 ns |  9.32 ns | 0.1965 |   3.62 KB |
+| BasicStatesRunsSync  | 100              | 686.1 ns | 13.56 ns | 16.66 ns | 0.1965 |   3.62 KB |
+| BasicStatesRunsAsync | 1000             | 688.5 ns |  6.22 ns |  5.20 ns | 0.1965 |   3.62 KB |
+| BasicStatesRunsSync  | 1000             | 667.7 ns |  6.12 ns |  5.73 ns | 0.1965 |   3.62 KB |
+| BasicStatesRunsAsync | 10000            | 694.7 ns |  3.33 ns |  2.78 ns | 0.1965 |   3.62 KB |
+| BasicStatesRunsSync  | 10000            | 679.2 ns | 11.24 ns |  8.78 ns | 0.1965 |   3.62 KB |
 ```
 
 ###  v2.2.0-alpha1
