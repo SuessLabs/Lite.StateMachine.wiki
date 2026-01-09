@@ -1,8 +1,4 @@
-The following is a collection of Benchmark Tests
-
-## v2.2.0-alphaX
-
-Created benchmark tests for the state machine to showcase iterations of it executing.
+The following is a collection of Benchmark Tests to showcase release iterations.
 
 * Executes both sync and async
 * Transition Cycles: 1, 100, 1_000, 10_000
@@ -21,7 +17,9 @@ Legends:
   1 ns             : 1 Nanosecond (0.000000001 sec)
 ```
 
-### v2.2.0-alpha2
+## v2.2.x
+
+### v2.2.1
 
 Date: 2026-01-04
 
@@ -53,6 +51,25 @@ Date: 2026-01-03
 | BasicStatesRunsSync      | 1000             | 664.2 ns |  6.05 ns |  5.66 ns | 0.1926 |   3.55 KB |
 | BasicStatesRunsAsync     | 10000            | 713.4 ns | 14.23 ns | 18.50 ns | 0.1926 |   3.55 KB |
 | BasicStatesRunsSync      | 10000            | 718.9 ns | 13.45 ns | 26.24 ns | 0.1926 |   3.55 KB |
+```
+
+## Pre-Releases
+
+### v2.3.0-Alpha1
+
+Date: 2026-01-09
+
+```
+| Method               | CyclesBeforeExit | Mean     | Error    | StdDev   | Gen0   | Allocated |
+|--------------------- |----------------- |---------:|---------:|---------:|-------:|----------:|
+| BasicStatesRunsAsync | 1                | 743.3 ns | 13.46 ns | 11.93 ns | 0.1974 |   3.64 KB |
+| BasicStatesRunsSync  | 1                | 709.5 ns | 12.86 ns | 13.76 ns | 0.1974 |   3.64 KB |
+| BasicStatesRunsAsync | 100              | 701.1 ns | 13.52 ns | 12.65 ns | 0.1974 |   3.64 KB |
+| BasicStatesRunsSync  | 100              | 710.0 ns | 12.20 ns | 11.41 ns | 0.1974 |   3.64 KB |
+| BasicStatesRunsAsync | 1000             | 718.8 ns |  5.97 ns |  4.66 ns | 0.1974 |   3.64 KB |
+| BasicStatesRunsSync  | 1000             | 704.2 ns | 10.97 ns | 10.26 ns | 0.1974 |   3.64 KB |
+| BasicStatesRunsAsync | 10000            | 726.3 ns | 14.33 ns | 15.33 ns | 0.1974 |   3.64 KB |
+| BasicStatesRunsSync  | 10000            | 725.5 ns | 11.70 ns | 10.37 ns | 0.1974 |   3.64 KB |
 ```
 
 ## Benchmark Classes
