@@ -6,6 +6,12 @@ The following is a collection of Benchmark Tests to showcase release iterations.
 * Sample alternate configuration
 
 ```
+BenchmarkDotNet v0.15.8, Windows 11 (10.0.22631.6345/23H2/2023Update/SunValley3)
+13th Gen Intel Core i9-13950HX 2.20GHz, 1 CPU, 32 logical and 24 physical cores
+.NET SDK 10.0.101
+  [Host]     : .NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v3
+  DefaultJob : .NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v3
+
 Legends:
   CyclesBeforeExit : Value of the 'CyclesBeforeExit' parameter
   Mean             : Arithmetic mean of all measurements
@@ -54,6 +60,24 @@ Date: 2026-01-03
 ```
 
 ## Pre-Releases
+
+### v2.3.0-Alpha2
+
+* Date: 2026-01-10 - _Improve Context_
+* Story: #88
+
+```
+| Method               | CyclesBeforeExit | Mean     | Error    | StdDev   | Gen0   | Allocated |
+|--------------------- |----------------- |---------:|---------:|---------:|-------:|----------:|
+| BasicStatesRunsAsync | 1                | 611.5 ns |  2.75 ns |  2.57 ns | 0.1526 |   2.81 KB |
+| BasicStatesRunsSync  | 1                | 608.8 ns |  5.26 ns |  4.66 ns | 0.1526 |   2.81 KB |
+| BasicStatesRunsAsync | 100              | 613.9 ns |  3.59 ns |  3.35 ns | 0.1526 |   2.81 KB |
+| BasicStatesRunsSync  | 100              | 609.2 ns |  3.58 ns |  3.17 ns | 0.1526 |   2.81 KB |
+| BasicStatesRunsAsync | 1000             | 613.9 ns |  5.39 ns |  4.78 ns | 0.1526 |   2.81 KB |
+| BasicStatesRunsSync  | 1000             | 606.4 ns |  5.32 ns |  4.71 ns | 0.1526 |   2.81 KB |
+| BasicStatesRunsAsync | 10000            | 613.7 ns |  8.11 ns |  7.58 ns | 0.1526 |   2.81 KB |
+| BasicStatesRunsSync  | 10000            | 616.9 ns | 11.39 ns | 10.65 ns | 0.1526 |   2.81 KB |
+```
 
 ### v2.3.0-Alpha1
 
