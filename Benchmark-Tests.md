@@ -41,21 +41,36 @@ Date: 2026-01-04
 Date: 2026-01-03
 
 ```
-| Method                   | CyclesBeforeExit | Mean     | Error    | StdDev   | Gen0   | Allocated |
-|------------------------- |----------------- |---------:|---------:|---------:|-------:|----------:|
-| BasicStatesRunsAsync     | 1                | 999.9 ns | 19.26 ns | 18.91 ns | 0.1926 |   3.55 KB |
-| BasicStatesRunsSync      | 1                | 977.8 ns | 19.57 ns | 47.25 ns | 0.1926 |   3.55 KB |
-| BasicStatesRunsAsync     | 100              | 738.8 ns | 14.81 ns | 32.20 ns | 0.1926 |   3.55 KB |
-| BasicStatesRunsSync      | 100              | 691.0 ns | 11.56 ns | 10.81 ns | 0.1926 |   3.55 KB |
-| BasicStatesRunsAsync     | 1000             | 702.0 ns |  7.57 ns |  6.71 ns | 0.1926 |   3.55 KB |
-| BasicStatesRunsSync      | 1000             | 664.2 ns |  6.05 ns |  5.66 ns | 0.1926 |   3.55 KB |
-| BasicStatesRunsAsync     | 10000            | 713.4 ns | 14.23 ns | 18.50 ns | 0.1926 |   3.55 KB |
-| BasicStatesRunsSync      | 10000            | 718.9 ns | 13.45 ns | 26.24 ns | 0.1926 |   3.55 KB |
+| Method               | CyclesBeforeExit | Mean     | Error    | StdDev   | Gen0   | Allocated |
+|----------------------|----------------- |---------:|---------:|---------:|-------:|----------:|
+| BasicStatesRunsAsync | 1                | 999.9 ns | 19.26 ns | 18.91 ns | 0.1926 |   3.55 KB |
+| BasicStatesRunsSync  | 1                | 977.8 ns | 19.57 ns | 47.25 ns | 0.1926 |   3.55 KB |
+| BasicStatesRunsAsync | 100              | 738.8 ns | 14.81 ns | 32.20 ns | 0.1926 |   3.55 KB |
+| BasicStatesRunsSync  | 100              | 691.0 ns | 11.56 ns | 10.81 ns | 0.1926 |   3.55 KB |
+| BasicStatesRunsAsync | 1000             | 702.0 ns |  7.57 ns |  6.71 ns | 0.1926 |   3.55 KB |
+| BasicStatesRunsSync  | 1000             | 664.2 ns |  6.05 ns |  5.66 ns | 0.1926 |   3.55 KB |
+| BasicStatesRunsAsync | 10000            | 713.4 ns | 14.23 ns | 18.50 ns | 0.1926 |   3.55 KB |
+| BasicStatesRunsSync  | 10000            | 718.9 ns | 13.45 ns | 26.24 ns | 0.1926 |   3.55 KB |
 ```
 
 ## Pre-Releases
 
 ### v2.3.0-Alpha1
+
+Date: 2026-01-10
+
+```
+| Method               | CyclesBeforeExit | Mean     | Error   | StdDev  | Gen0   | Allocated |
+|--------------------- |----------------- |---------:|--------:|--------:|-------:|----------:|
+| BasicStatesRunsAsync | 1                | 680.2 ns | 6.87 ns | 6.43 ns | 0.1974 |   3.64 KB |
+| BasicStatesRunsSync  | 1                | 664.9 ns | 2.76 ns | 2.58 ns | 0.1974 |   3.64 KB |
+| BasicStatesRunsAsync | 100              | 672.6 ns | 6.35 ns | 5.63 ns | 0.1974 |   3.64 KB |
+| BasicStatesRunsSync  | 100              | 652.7 ns | 4.04 ns | 3.38 ns | 0.1974 |   3.64 KB |
+| BasicStatesRunsAsync | 1000             | 667.9 ns | 9.63 ns | 8.53 ns | 0.1974 |   3.64 KB |
+| BasicStatesRunsSync  | 1000             | 662.1 ns | 6.22 ns | 5.51 ns | 0.1974 |   3.64 KB |
+| BasicStatesRunsAsync | 10000            | 669.8 ns | 6.42 ns | 6.00 ns | 0.1974 |   3.64 KB |
+| BasicStatesRunsSync  | 10000            | 662.6 ns | 4.22 ns | 3.74 ns | 0.1974 |   3.64 KB |
+```
 
 Date: 2026-01-09
 
