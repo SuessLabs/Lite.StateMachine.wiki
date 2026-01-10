@@ -38,7 +38,29 @@ Result.Error;
 Result.Failure;
 ```
 
-### Dependency Injection
+## Context - Preload With Parameters
+
+As of v2.3, you can use `AddContext(...)` method to pre-load Properties and Errors into the `Context`. The design change removed the ability to pass in the `PropertyBag` parameters via the `RunAsync(..)` method.
+
+> v2.2.1 and before, use, `RunAsync(TStateId, properties, errors);` for passing the data into the Context.
+
+```cs
+// Context properties that you want to start out with
+var ctxProperties = new PropertyBag()
+{
+  { ParameterType.Counter, 0 },
+  { ParameterType.TestExecutionOrder, true },
+};
+
+var machine = await new StateMachine<StateId>()
+  .RegisterState<BasicState1>(StateId.State1, StateId.State2)
+  .RegisterState<BasicState2>(StateId.State2, StateId.State3)
+  .RegisterState<BasicState3>(StateId.State3)
+  .AddContext(ctxProperties)
+  .RunAsync(BasicStateId.State1, cancellationToken: TestContext.CancellationToken);
+```
+
+## Dependency Injection
 
 The Lite.StateMachine offers the flexibility for any Dependency Injection (DI) framework to plug-into it, so that you can consume other classes/services via each state's constructor.
 
